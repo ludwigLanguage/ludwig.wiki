@@ -1,4 +1,3 @@
-# Declarations
 Declarations are used to assign variable names to various values. They use the following syntax:
 ```
 <variable_name> = <value>
