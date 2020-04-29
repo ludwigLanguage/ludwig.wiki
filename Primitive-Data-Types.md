@@ -1,4 +1,4 @@
-# Primitive Data Types
+
 There are three primary data types that are common through out all Ludwig programs. These include the `string`, the `number` and the `boolean`. These data types function much the same way that they do in other languages. 
 ## Strings
 This is no `char` construct in the Ludwig language. In fact, as you'll see later, we have cut out a lot of primitive data types that are present in other languages for simplicity's sake. The syntax for a `string` comes in two different forms, in much the same way python strings do. Single quote strings, and double quote strings.
