@@ -66,7 +66,7 @@ false
 3) `==` returns `true` if the left AND the right are equal to each other
 4) `!=` returns `true` if the left AND the right are not equal to each other.
 
-# Nil
+## Nil
 The nil type is an empty place holder type. It is similar to `None` in python, or `nil` in Go. It is created by simply writing `nil`.
 Example (this hardly seems necessary):
 ```
