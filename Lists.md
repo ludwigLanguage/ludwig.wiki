@@ -1,4 +1,4 @@
-# Lists
+
 Lists are collections of values. Lists in Ludwig operate in much the same way they do in Python. Any data type can be stored in a list, even a mixture of different types can be stored in the same list. The syntax is also similar to python, using square brackets.
 ```
 [<value>, ... ]
