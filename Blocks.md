@@ -1,4 +1,4 @@
-# Blocks
+
 Blocks are groups of multiple expressions that return the value of the last expression evaluated. There are two primary types of blocks. Scoped blocks are notated using curly brackets `{...}` and un-scoped blocks are notated using do-end notation `do...end`. Scoped blocks do not effect any values outside of the block. Un-scoped blocks, however, do.
 
 ## Scoped Blocks
