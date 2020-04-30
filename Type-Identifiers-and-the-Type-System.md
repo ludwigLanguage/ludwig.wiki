@@ -1,4 +1,3 @@
-# Type Identifiers
 Type identifiers are used in Ludwig to enforce any typing restrictions programmers might want to enforce using two built in functions. These functions are the `type_of()` built in, which returns the type identifier associated with the value passed to the function, and `check_type()` built in which checks a value against a given type identifier and raises an error if they do not match. The beauty of using this type of type system is that it allows developers to choose how restricted they want their typing to be, or if they want a function to accept more than one type.
 
 ## Available Type Identifiers
