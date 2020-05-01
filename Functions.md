@@ -39,4 +39,12 @@ sayHello("World") ## Prints out "Hello World"
 In the previous example, the `mkGreeting` function returned another function that we assigned to the identifier `sayHello`. We then called the `sayHello` function with `"Hello"` as the argument. That resulted in the printing of `"Hello World"`
 
 ## Functions and Scope
-The rule surrounding functions and scope is simple. All functions are executed in their own scope, regardless of whether or not you use a `{...}` block or a `do...end` block.
+The rule surrounding functions and scope is simple. All functions are executed in their own scope, regardless of whether or not you use a `{...}` block or a `do...end` block. Function scopes will also contain values defined before the function was declared.
+```
+a = 10
+addTen = func(x) a + x
+
+a = 100
+y = 2
+addTen(y) #Returns 12
+```
