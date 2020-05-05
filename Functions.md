@@ -27,6 +27,15 @@ This behavior extends to the use of blocks in functions. If the function is anon
     x + y
 })(1, 2)
 ```
+## Tail Recursion
+You can use recursion in you function by calling the `recurse()` function inside your function body.
+```
+foreverHello = func() {
+    println("Hello")
+    recurse()
+}
+foreverHello() ## Infinite loop
+```
 ## Functions as values
 Because all function are anonymous, and expressions, you can return a function from another function just as you might return any other value.
 ```
